@@ -4,6 +4,34 @@
     <title>Butter Edit</title>
     <language>ko</language>
     <item>
+      <title>버터 편집 1.0.3</title>
+      <pubDate>Sun, 29 Nov 2026 15:41:02 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>버터 에디트 1.0.3</h3>
+<ul>
+  <li>사진을 크게 열 때, 다음 장으로 넘길 때, 보정한 사진을 처음 열 때 더 빨리 뜹니다.</li>
+  <li>새 설정 “편집용 바탕 미리 만들기”: 사진을 보지 않는 동안 폴더 사진의 편집용 바탕을 미리 만들어, 사진을 열자마자 슬라이더를 부드럽게 움직일 수 있습니다. 처음에는 켜져 있습니다.</li>
+  <li>열린 폴더를 다 미리 만들면 사이드바의 다른 촬영 폴더도 최근 것부터 미리 만듭니다.</li>
+  <li>앱을 다시 켤 때 이미 다 만들어 둔 사진은 바로 건너뜁니다.</li>
+  <li>격자에서 보정한 사진이 더 빨리 보이고, 여러 장에 보정을 붙여 넣을 때 진행 창이 뜹니다.</li>
+  <li>캐시 최대 크기의 기본값이 “자동”(캐시를 둔 디스크의 10%, 30GB 이상)이 됩니다. 직접 고른 값은 그대로입니다.</li>
+  <li>업데이트한 뒤 처음 한 번은 미리보기를 다시 만듭니다.</li>
+</ul>
+<h3>Butter Edit 1.0.3</h3>
+<ul>
+  <li>Photos open faster in the large view, when moving to the next photo, and when opening an edited photo for the first time.</li>
+  <li>New setting “Build editing bases ahead of time”: while you are not viewing photos, Butter Edit prepares each photo's editing base so sliders respond smoothly the moment you open it. On by default.</li>
+  <li>After the open folder is ready, other shoot folders in the sidebar are prepared too, newest first.</li>
+  <li>On relaunch, photos that are already prepared are skipped right away.</li>
+  <li>Edited photos appear sooner in the grid, and pasting edits onto many photos shows a progress window.</li>
+  <li>The default maximum cache size is now “Automatic” (10% of the cache disk, at least 30 GB). A size you chose stays as it is.</li>
+  <li>Previews are rebuilt once after updating.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/mmangmm/butter-edit/releases/download/v1.0.3/ButterEdit-1.0.3.dmg" sparkle:edSignature="/brIi/Cd+FhvyDobHvwMYG3MccajxXBT5AA11V+YL0X94zK+XoxEPkRSwyQV+sm/Myx/I+QMIptrV0f+VqChBw==" length="157351806" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Butter Edit 1.0.3 (Windows)</title>
       <pubDate>Thu, 26 Nov 2026 02:00:00 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
