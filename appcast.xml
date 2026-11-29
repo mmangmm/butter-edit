@@ -32,6 +32,23 @@
       <enclosure url="https://github.com/mmangmm/butter-edit/releases/download/v1.0.3/ButterEdit-1.0.3.dmg" sparkle:edSignature="/brIi/Cd+FhvyDobHvwMYG3MccajxXBT5AA11V+YL0X94zK+XoxEPkRSwyQV+sm/Myx/I+QMIptrV0f+VqChBw==" length="157351806" type="application/octet-stream"/>
     </item>
     <item>
+      <title>Butter Edit 1.0.4 (Windows)</title>
+      <pubDate>Sun, 29 Nov 2026 17:30:00 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <description><![CDATA[<h3>버터 에디트 1.0.4 (윈도우)</h3>
+<ul>
+  <li>여러 장에 보정을 붙여 넣거나, 설정을 동기화하거나, 프리셋을 적용하면 진행 창이 뜹니다. 새 썸네일이 다 만들어지면 저절로 닫힙니다.</li>
+  <li>사진이 많은 폴더에서 일부 썸네일이 다시 그려지지 않던 문제를 고쳤습니다.</li>
+</ul>
+<h3>Butter Edit 1.0.4 (Windows)</h3>
+<ul>
+  <li>Pasting edits, syncing settings or applying a preset to several photos now shows a progress window. It closes by itself when the new thumbnails are ready.</li>
+  <li>Fixed some thumbnails not redrawing in folders with many photos.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/mmangmm/butter-edit/releases/download/win-v1.0.4/ButterEdit-Setup-1.0.4.exe" sparkle:os="windows" sparkle:edSignature="izHxXUEBaJnkHuwEWtRBYlUuOQj9rz0TKKIM3ObXIkx9xP6u0Fs8c/nAJXHT6mXzAmWfbYJJ/6V+R9bMEi7VBg==" length="555712289" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Butter Edit 1.0.3 (Windows)</title>
       <pubDate>Thu, 26 Nov 2026 02:00:00 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
